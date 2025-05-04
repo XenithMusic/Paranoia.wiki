@@ -1,3 +1,3 @@
 # For Developers
-[System Calls](b)
+[System Calls](https://github.com/XenithMusic/Paranoia/wiki/System-Calls)
 # For Users
